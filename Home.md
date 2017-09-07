@@ -1,4 +1,4 @@
-Maintining large sets
+# Maintaining large sets
 
 A set is a collection unique items; In order to maintain a set the write operation can check if the element is present in the set and just skip insertion. However, read-check & update the set can be costly as set grows to a large size.  
 
@@ -6,7 +6,7 @@ There are cases where sets are large that it cannot be held in memory , hence ne
 
 A simple way is to store items as they arrive , and during read operation return the unique items, filtering the duplicates. This approach increases the number of writes, and makes reads slow.  
 
-##Avoiding large number of writes  
+## Avoiding large number of writes  
 
 In case the item is already inserted into set , there is no need to write set again. This is can be done by maintaining a bloom filter for the set. The bloom filter allows for quick check and now with succinct representation the check is faster and scales.  
 
